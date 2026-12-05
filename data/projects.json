@@ -1363,6 +1363,25 @@
         "contract_address": null,
         "coingecko_id": "trackgood-ai"
       }
+    },
+    {
+      "id": "x402-code-audit-desk",
+      "name": "x402 Code Audit Desk",
+      "description": "Code and release QA via Streamable HTTP MCP and x402 USDC on Base or Solana.",
+      "website": "https://questionnaire-faculty-beauty-generator.trycloudflare.com",
+      "docs": "https://questionnaire-faculty-beauty-generator.trycloudflare.com/openapi.json",
+      "twitter": null,
+      "telegram": null,
+      "discord": null,
+      "farcaster": null,
+      "youtube": null,
+      "reddit": null,
+      "medium": null,
+      "github": null,
+      "logo": null,
+      "tags": ["services"],
+      "facilitator": null,
+      "token": null
     }
   ],
   "_meta": {
