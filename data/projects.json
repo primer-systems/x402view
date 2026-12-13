@@ -1363,6 +1363,25 @@
         "contract_address": null,
         "coingecko_id": "trackgood-ai"
       }
+    },
+    {
+      "id": "humanshot-geo-probe",
+      "name": "HumanShot GEO Probe",
+      "description": "Compare ChatGPT web answers and citations across Korea, Japan, and the US via x402.",
+      "website": "https://humanshot.dev",
+      "docs": "https://humanshot.dev/openapi.json",
+      "twitter": null,
+      "telegram": null,
+      "discord": null,
+      "farcaster": null,
+      "youtube": null,
+      "reddit": null,
+      "medium": null,
+      "github": null,
+      "logo": null,
+      "tags": ["services"],
+      "facilitator": null,
+      "token": null
     }
   ],
   "_meta": {
