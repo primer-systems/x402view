@@ -1363,6 +1363,25 @@
         "contract_address": null,
         "coingecko_id": "trackgood-ai"
       }
+    },
+    {
+      "id": "darwin-income-mcp",
+      "name": "DARWIN Income MCP",
+      "description": "Pay-per-call x402 security intel: scam scans, EVM risk digests & bug-bounty scope on Base.",
+      "website": "https://darwin-omega-wealth-swarm-jfzg.onrender.com/income",
+      "docs": "https://darwin-omega-wealth-swarm-jfzg.onrender.com/openapi.json",
+      "twitter": null,
+      "telegram": null,
+      "discord": null,
+      "farcaster": null,
+      "youtube": null,
+      "reddit": null,
+      "medium": null,
+      "github": "ryder777777/darwin-omega-wealth-swarm",
+      "logo": "assets/logos/darwin-income-mcp.png",
+      "tags": ["services"],
+      "facilitator": null,
+      "token": null
     }
   ],
   "_meta": {
