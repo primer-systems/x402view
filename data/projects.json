@@ -1363,6 +1363,27 @@
         "contract_address": null,
         "coingecko_id": "trackgood-ai"
       }
+    },
+    {
+      "id": "satport",
+      "name": "Satport",
+      "description": "Find APIs for PDF tables, web citations, CSV checks and package updates. Pay per call with x402.",
+      "website": "https://satport.app",
+      "docs": "https://satport.app/connect",
+      "twitter": null,
+      "telegram": null,
+      "discord": null,
+      "farcaster": null,
+      "youtube": null,
+      "reddit": null,
+      "medium": null,
+      "github": "algocracy-ai/satport-connect",
+      "logo": null,
+      "tags": [
+        "services"
+      ],
+      "facilitator": null,
+      "token": null
     }
   ],
   "_meta": {
